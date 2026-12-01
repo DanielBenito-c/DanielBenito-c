@@ -15,7 +15,7 @@ Hi 👋! My name is Daniel and I'm a SWE from Spain
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=DanielBenito-c&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-## 🐍 Contribution Snake
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanielBenito-c/DanielBenito-c/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanielBenito-c/DanielBenito-c/output/github-snake.svg" />
