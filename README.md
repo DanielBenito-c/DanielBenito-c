@@ -12,10 +12,6 @@ Hi 👋! My name is Daniel and I'm a SWE from Spain
 ![](https://streak-stats.demolab.com/?user=DanielBenito-c&theme=dracula&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=DanielBenito-c&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=DanielBenito-c&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanielBenito-c/DanielBenito-c/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanielBenito-c/DanielBenito-c/output/github-snake.svg" />
