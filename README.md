@@ -21,4 +21,9 @@ Hi 👋! My name is Daniel and I'm a SWE from Spain
 ---
 [![](https://komarev.com/ghpvc/?username=DanielBenito-c&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🐍 Contribution Snake
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanielBenito-c/DanielBenito-c/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanielBenito-c/DanielBenito-c/output/github-snake.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/DanielBenito-c/DanielBenito-c/output/github-snake.svg" />
+</picture>
